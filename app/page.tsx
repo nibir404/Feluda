@@ -1,25 +1,7 @@
-import Hero from "@/components/home/Hero";
-import Crime from "@/components/home/Crime";
-import CaseFile from "@/components/home/CaseFile";
-import PRScroll from "@/components/home/PRScroll";
-import Engine from "@/components/home/Engine";
-import LiveReview from "@/components/home/LiveReview";
-import Configure from "@/components/home/Configure";
-import AttackTeaser from "@/components/home/AttackTeaser";
-import CTA from "@/components/CTA";
+import SessionSwitch from "@/components/v2/SessionSwitch";
+import HomeOut from "@/components/v2/pages/HomeOut";
+import HomeIn from "@/components/v2/pages/HomeIn";
 
 export default function Home() {
-  return (
-    <>
-      <Hero />
-      <Crime />
-      <CaseFile />
-      <PRScroll />
-      <Engine />
-      <LiveReview />
-      <Configure />
-      <AttackTeaser />
-      <CTA />
-    </>
-  );
+  return <SessionSwitch out={<HomeOut />} in={<HomeIn />} />;
 }

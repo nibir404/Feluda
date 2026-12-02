@@ -1,12 +1,10 @@
 import type { Metadata } from "next";
-import QuickStart from "@/components/docs/QuickStart";
+import SessionSwitch from "@/components/v2/SessionSwitch";
+import DocsOut from "@/components/v2/pages/DocsOut";
+import DocsIn from "@/components/v2/pages/DocsIn";
 
-export const metadata: Metadata = {
-  title: "Docs — Quick start",
-  description: "Your first Feluda case in five steps: continue with Puku, connect GitHub or GitLab, pick repositories and open a pull request.",
-  alternates: { canonical: "/docs" },
-};
+export const metadata: Metadata = { title: "Docs", description: "Get Feluda running: connect a provider, configure reviews and run your first pentest.", alternates: { canonical: "/docs" } };
 
 export default function Docs() {
-  return <QuickStart />;
+  return <SessionSwitch out={<DocsOut />} in={<DocsIn />} />;
 }

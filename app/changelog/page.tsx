@@ -1,12 +1,8 @@
 import type { Metadata } from "next";
-import Changelog from "@/components/changelog/Changelog";
+import Page from "@/components/v2/pages/Changelog";
 
-export const metadata: Metadata = {
-  title: "Changelog — the case log",
-  description: "What's new in Feluda: agentic pentests, GitLab support, analytics export and what's coming next.",
-  alternates: { canonical: "/changelog", types: { "application/rss+xml": "/changelog/rss.xml" } },
-};
+export const metadata: Metadata = { title: "Changelog", description: "What shipped in Feluda.", alternates: { canonical: "/changelog" } };
 
-export default function Page() {
-  return <Changelog />;
+export default function Route() {
+  return <Page />;
 }
